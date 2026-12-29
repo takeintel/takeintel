@@ -4,6 +4,11 @@ source "https://rubygems.org"
 
 gem "jekyll-theme-chirpy", "~> 7.6"
 
+# Required explicitly on Ruby 3.4+ (removed from default gems)
+gem "bigdecimal"
+gem "csv"
+gem "base64"
+
 gem "html-proofer", "~> 5.0", group: :test
 
 platforms :windows, :jruby do
