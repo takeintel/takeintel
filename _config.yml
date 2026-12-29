@@ -23,7 +23,7 @@ description: >- # used by SEO meta tags and Atom feed (keep 120–155 chars)
 
 # IMPORTANT: Set your live domain before deploying (no trailing slash).
 # Example: 'https://takeintel.com' or 'https://username.github.io'
-url: ""
+url: "https://takeintel.pages.dev/"
 
 github:
   username: # add your GitHub username when ready
